@@ -139,7 +139,7 @@ nav a:hover {
 section {
    font-size: 35px;
    padding: 40px;
-   background-color: #000;
+   background-color: #131010;
    color: rgb(117, 243, 55); /* ESTO ES LO QUE FALTABA */
    border-radius: 10px;
 }
