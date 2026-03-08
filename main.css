@@ -1,18 +1,114 @@
+/* ===========================
+   VIDEO DE FONDO
+=========================== */
+#video-fondo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    min-width: 100%;
+    min-height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+/* Contenido por encima del vídeo */
+.contenido {
+    position: relative;
+    z-index: 1;
+    color: white;
+}
+
+/* ===========================
+   ESTILOS GENERALES
+=========================== */
 body {
    font-family: Arial, sans-serif;
    margin: 0;
-   background-color: #f4f4f4;
+   background-color: #000; /* Fondo oscuro para que el neón destaque */
 }
 
+/* ===========================
+   CONTENEDORES CENTRADOS
+=========================== */
+header,
+section,
+footer {
+   max-width: 900px;
+   margin: 40px auto;
+   padding: 30px;
+   background-color: #000;
+   border: 3px solid #39ff14;
+   box-shadow: 0 0 15px #39ff14;
+   animation: borderGlow 2s ease-in-out infinite alternate;
+   border-radius: 10px;
+}
+
+/* ===========================
+   HEADER NEÓN
+=========================== */
 header {
-   background-color: #003366;
-   color: white;
-   padding: 20px;
    text-align: center;
+   border-width: 10px; /* Borde más grueso */
 }
 
+/* Texto neón */
+header h1 {
+   color: #39ff14;
+   font-size: 3rem;
+   text-shadow:
+      0 0 5px #39ff14,
+      0 0 10px #39ff14,
+      0 0 20px #39ff14,
+      0 0 40px #32cd32;
+   animation: neonText 1.5s ease-in-out infinite alternate;
+}
+
+/* ===========================
+   ANIMACIONES
+=========================== */
+@keyframes neonText {
+   from {
+      text-shadow:
+         0 0 5px #39ff14,
+         0 0 10px #39ff14,
+         0 0 20px #39ff14;
+   }
+   to {
+      text-shadow:
+         0 0 20px #39ff14,
+         0 0 40px #39ff14,
+         0 0 80px #39ff14;
+   }
+}
+
+@keyframes borderGlow {
+   from {
+      box-shadow:
+         0 0 10px #39ff14,
+         0 0 20px #39ff14;
+      border-color: #39ff14;
+   }
+   to {
+      box-shadow:
+         0 0 20px #39ff14,
+         0 0 40px #39ff14,
+         0 0 60px #39ff14;
+      border-color: #32ff32;
+   }
+}
+
+/* ===========================
+   MENÚ DE NAVEGACIÓN
+=========================== */
 nav {
-   background-color: #005599;
+   max-width: 900px;
+   margin: 20px auto;
+   padding: 15px;
+   background-color: #000;
+   border: 3px solid #39ff14;
+   box-shadow: 0 0 15px #39ff14;
+   animation: borderGlow 2s ease-in-out infinite alternate;
+   border-radius: 10px;
 }
 
 nav ul {
@@ -37,15 +133,29 @@ nav a:hover {
    color: #ffcc00;
 }
 
+/* ===========================
+   SECCIONES Y FOOTER
+=========================== */
 section {
+   font-size: 35px;
    padding: 40px;
-   background-color: white;
-   margin: 20px;
-   border-radius: 8px;
+   background-color: #000;
+   color: rgb(117, 243, 55); /* ESTO ES LO QUE FALTABA */
+   border-radius: 10px;
 }
 
+section p {
+   font-size: 35px;
+   line-height: 1.6;
+}
+.imagen-equipo {
+   width: 100%;
+   border: 3px solid #39ff14;
+   border-radius: 10px;
+   box-shadow: 0 0 15px #39ff14;
+}
 footer {
-   background-color: #003366;
+   background-color: #000;
    color: white;
    text-align: center;
    padding: 15px;
